@@ -9,7 +9,7 @@
 	"dependencies": {
 		"@earendil-works/pi-ai": "0.83.0",
 		"@flue/runtime": "2.1.1",
-		"@sokko/flue": "0.6.0",
+		"@sokko/flue": "0.6.1",
 		"hono": "4.12.32"
 	},
 	"devDependencies": {
